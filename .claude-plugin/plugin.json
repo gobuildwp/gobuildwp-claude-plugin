@@ -1,17 +1,29 @@
 {
   "name": "gobuildwp",
+  "displayName": "WordPress MCP by GoBuildWP",
   "version": "1.0.2",
-  "description": "Manage the WordPress sites authorized in your GoBuildWP Cloud account: content, supported page builders, WooCommerce catalog data, SEO and site health, with recorded changes and undo for changes the site marks reversible.",
+  "description": "WordPress MCP: build and manage the WordPress sites in your GoBuildWP Cloud account. Pages, page builders, WooCommerce catalog, SEO, security, updates and site health, with approvals and undo.",
   "author": {
     "name": "GoBuildWP",
     "email": "support@gobuildwp.com",
     "url": "https://gobuildwp.com"
   },
   "homepage": "https://gobuildwp.com",
+  "repository": "https://github.com/gobuildwp/gobuildwp-claude-plugin",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://gobuildwp.com/privacy",
+  "termsOfServiceUrl": "https://gobuildwp.com/terms",
+  "supportUrl": "https://gobuildwp.com/support",
+  "documentationUrl": "https://gobuildwp.com/docs",
   "license": "SEE LICENSE IN LICENSE",
-  "repository": "https://github.com/gobuildwp/gobuildwp-claude-plugin",
-  "keywords": ["wordpress", "mcp", "elementor", "woocommerce", "seo", "website", "cms"],
+  "keywords": [
+    "wordpress",
+    "mcp",
+    "elementor",
+    "woocommerce",
+    "seo",
+    "website",
+    "cms"
+  ],
   "mcpServers": "./.mcp.json"
 }
