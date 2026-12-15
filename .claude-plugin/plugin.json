@@ -8,7 +8,10 @@
     "url": "https://gobuildwp.com"
   },
   "homepage": "https://gobuildwp.com",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://gobuildwp.com/privacy",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["wordpress", "elementor", "woocommerce", "website", "cms"],
+  "repository": "https://github.com/gobuildwp/gobuildwp-claude-plugin",
+  "keywords": ["wordpress", "mcp", "elementor", "woocommerce", "seo", "website", "cms"],
   "mcpServers": "./.mcp.json"
 }
