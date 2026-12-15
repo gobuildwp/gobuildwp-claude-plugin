@@ -1,0 +1,14 @@
+{
+  "name": "gobuildwp",
+  "version": "1.0.2",
+  "description": "Manage the WordPress sites authorized in your GoBuildWP Cloud account: content, supported page builders, WooCommerce catalog data, SEO and site health, with recorded changes and undo for changes the site marks reversible.",
+  "author": {
+    "name": "GoBuildWP",
+    "email": "support@gobuildwp.com",
+    "url": "https://gobuildwp.com"
+  },
+  "homepage": "https://gobuildwp.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["wordpress", "elementor", "woocommerce", "website", "cms"],
+  "mcpServers": "./.mcp.json"
+}

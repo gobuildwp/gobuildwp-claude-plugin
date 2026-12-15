@@ -1,0 +1,19 @@
+{
+  "name": "gobuildwp",
+  "owner": {
+    "name": "GoBuildWP",
+    "email": "support@gobuildwp.com"
+  },
+  "metadata": {
+    "description": "GoBuildWP plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "gobuildwp",
+      "source": "./",
+      "description": "Manage your authorized WordPress sites through GoBuildWP Cloud.",
+      "category": "productivity",
+      "homepage": "https://gobuildwp.com"
+    }
+  ]
+}
